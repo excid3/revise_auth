@@ -159,6 +159,9 @@ GEM
     net-smtp (0.5.2)
       net-protocol
     nio4r (2.8.1)
+    nokogiri (1.20.0)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.20.0-aarch64-linux-gnu)
       racc (~> 1.4)
     nokogiri (1.20.0-arm64-darwin)
@@ -174,6 +177,7 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
+    prism (2.3.0)
     prism (2.3.0-aarch64-linux-gnu)
     prism (2.3.0-arm64-darwin)
     prism (2.3.0-x86_64-darwin)
@@ -308,6 +312,7 @@ PLATFORMS
   arm64-darwin-23
   arm64-darwin-24
   arm64-darwin-25
+  ruby
   x86_64-darwin-23
   x86_64-linux
 
@@ -325,4 +330,4 @@ DEPENDENCIES
   web-console
 
 BUNDLED WITH
-  4.0.11
+  4.1.4
